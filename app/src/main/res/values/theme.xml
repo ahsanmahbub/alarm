@@ -1,0 +1,9 @@
+<resources>
+ <string name="app_name">Daybreak</string>
+ <color name="pine">#172F30</color>
+ <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+   <item name="android:fontFamily">sans</item><item name="android:windowBackground">@color/pine</item>
+   <item name="android:colorAccent">#3C6A5F</item><item name="android:statusBarColor">@android:color/transparent</item>
+   <item name="android:navigationBarColor">@android:color/transparent</item>
+ </style>
+</resources>
